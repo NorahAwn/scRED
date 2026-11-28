@@ -1,0 +1,9 @@
+setting,n_pcs,k,hvg,source,neuronal_fold,glial_fold,neu_jaccard_vs_default,neu_spearman_vs_default
+default,50,15,3000,controls,1.665,0.93,,
+PCA=30,30,15,3000,controls,1.638,0.924,0.824,0.974
+PCA=100,100,15,3000,controls,1.587,1.032,0.795,0.96
+k=10,50,10,3000,controls,1.561,0.903,0.795,0.974
+k=30,50,30,3000,controls,1.707,0.965,0.775,0.965
+HVG=2000,50,15,2000,controls,1.481,1.017,0.464,0.913
+HVG=5000,50,15,5000,controls,1.67,1.002,0.429,0.933
+HVGsource=union,50,15,3000,controls+patients,1.674,0.972,0.492,0.92

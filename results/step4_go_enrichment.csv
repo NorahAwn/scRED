@@ -1,0 +1,46 @@
+context,term,adj_p,overlap,genes
+L2/3,SRP-dependent cotranslational protein targeting to membrane (GO:0006614),0.0229508160711783,5/90,RPS15;RPL31;RPL35;RPS27A;RPS24
+L2/3,cytoplasmic translation (GO:0002181),0.0229508160711783,5/93,RPS15;RPL31;RPL35;RPS27A;RPS24
+L2/3,cotranslational protein targeting to membrane (GO:0006613),0.0229508160711783,5/94,RPS15;RPL31;RPL35;RPS27A;RPS24
+L2/3,peptide biosynthetic process (GO:0043043),0.0229508160711783,6/162,RPS15;RPL31;RPL35;RPS27A;PCSK5;RPS24
+L2/3,protein targeting to ER (GO:0045047),0.0229508160711783,5/103,RPS15;RPL31;RPL35;RPS27A;RPS24
+L4,cell-cell adhesion via plasma-membrane adhesion molecules (GO:0098742),0.00012657484675913838,9/170,KIRREL3;PTPRD;PTPRT;ROBO2;TENM2;NLGN1;IL1RAPL1;CDH12;LRRC4C
+L4,regulation of synapse assembly (GO:0051963),0.0008599443088672372,5/47,ROBO2;PTPRD;NLGN1;CLSTN2;IL1RAPL1
+L4,anterograde trans-synaptic signaling (GO:0098916),0.0008599443088672372,9/244,CACNB2;NLGN1;HOMER1;SST;GRIK2;ASIC2;GABRG1;NRGN;GRIN1
+L4,positive regulation of synapse assembly (GO:0051965),0.0018921028945609,4/28,PTPRD;NLGN1;CLSTN2;IL1RAPL1
+L4,presynaptic membrane assembly (GO:0097105),0.0019132117307403,3/10,PTPRD;NLGN1;IL1RAPL1
+L5/6,cell-cell adhesion via plasma-membrane adhesion molecules (GO:0098742),6.384300109789471e-07,11/170,ROBO2;PTPRT;TENM2;ALCAM;TENM4;IL1RAPL1;CDH12;CNTN4;LRRC4C;CDH9;GPC6
+L5/6,heterophilic cell-cell adhesion via plasma membrane cell adhesion molecules (GO:0007157),0.0154828444393067,4/42,TENM2;ALCAM;TENM4;IL1RAPL1
+L5/6,neuron cell-cell adhesion (GO:0007158),0.0154828444393067,3/16,NRXN3;CNTN4;NCAM2
+L5/6,regulation of postsynapse organization (GO:0099175),0.0406956416400127,3/28,ARC;IL1RAPL1;SRCIN1
+L5/6,retinal ganglion cell axon guidance (GO:0031290),0.0406956416400127,2/6,ROBO2;ALCAM
+L5/6-CC,positive regulation of blood vessel endothelial cell migration (GO:0043536),0.0753234572202093,4/48,HSPB1;PRKD1;PTGS2;HDAC9
+L5/6-CC,modulation of chemical synaptic transmission (GO:0050804),0.0753234572202093,5/109,NPAS4;GRM3;ARC;CACNA1A;SYN3
+L5/6-CC,positive regulation of endothelial cell chemotaxis by VEGF-activated vascular endothelial growth factor receptor signaling pathway (GO:0038033),0.0753234572202093,2/5,HSPB1;PRKD1
+L5/6-CC,positive regulation of transcription by RNA polymerase II (GO:0045944),0.1184210549943447,13/908,MLIP;BEX1;PHF10;EGR4;RORA;FOS;ST18;FOSL2;NPAS4;NFIB;PRKD1;RPS27A;JUNB
+L5/6-CC,positive regulation of cell migration by vascular endothelial growth factor signaling pathway (GO:0038089),0.1184210549943447,2/8,HSPB1;PRKD1
+IN-PV,axon choice point recognition (GO:0016198),0.1128439957436332,2/5,ROBO2;ROBO1
+IN-PV,positive regulation of cell death (GO:0010942),0.1128439957436332,4/66,EGR1;PRNP;CDKN1B;FOS
+IN-PV,positive regulation of tau-protein kinase activity (GO:1902949),0.1128439957436332,2/6,EGR1;NAB2
+IN-PV,cellular response to metal ion (GO:0071248),0.1128439957436332,5/131,PRNP;JUN;NLGN1;CDKN1B;FOS
+IN-PV,positive regulation of pri-miRNA transcription by RNA polymerase II (GO:1902895),0.1128439957436332,3/34,EGR1;JUN;FOS
+IN-SST,SRP-dependent cotranslational protein targeting to membrane (GO:0006614),0.028753805104909,5/90,RPS6;RPL13;RPL23A;RPL10A;RPS11
+IN-SST,cytoplasmic translation (GO:0002181),0.028753805104909,5/93,RPS6;RPL13;RPL23A;RPL10A;RPS11
+IN-SST,cotranslational protein targeting to membrane (GO:0006613),0.028753805104909,5/94,RPS6;RPL13;RPL23A;RPL10A;RPS11
+IN-SST,protein targeting to ER (GO:0045047),0.028753805104909,5/103,RPS6;RPL13;RPL23A;RPL10A;RPS11
+IN-SST,nuclear-transcribed mRNA catabolic process (GO:0000956),0.028753805104909,6/171,EXOSC10;RPS6;RPL13;RPL23A;RPL10A;RPS11
+IN-SV2C,axon development (GO:0061564),0.0023400058575234,6/79,NTNG1;DCC;SLITRK4;CCK;CNTN4;CDK5R1
+IN-SV2C,axonogenesis (GO:0007409),0.0110587888833121,8/240,NTNG1;ROBO2;EPHA6;DCC;SLITRK4;CCK;CNTN4;CDK5R1
+IN-SV2C,cell morphogenesis involved in neuron differentiation (GO:0048667),0.0110587888833121,5/76,NTNG1;DCC;SLITRK4;CCK;CNTN4
+IN-SV2C,neuron cell-cell adhesion (GO:0007158),0.0136365638262513,3/16,CNTN4;NCAM2;CDK5R1
+IN-SV2C,homophilic cell adhesion via plasma membrane adhesion molecules (GO:0007156),0.0389753686761852,4/60,ROBO2;IGSF11;SDK1;CNTN4
+IN-VIP,negative regulation of inclusion body assembly (GO:0090084),0.0076000878186302,3/10,DNAJB1;DNAJA4;HSPA1A
+IN-VIP,regulation of inclusion body assembly (GO:0090083),0.0076000878186302,3/11,DNAJB1;DNAJA4;HSPA1A
+IN-VIP,negative regulation of cellular component organization (GO:0051129),0.0131553698756554,5/80,DNAJB1;TMEFF2;DNAJA4;CRYAB;HSPA1A
+IN-VIP,response to unfolded protein (GO:0006986),0.0205045028150423,4/49,DNAJB1;HSPB1;HSPD1;HSPA1A
+IN-VIP,apoptotic mitochondrial changes (GO:0008637),0.0812481005747728,3/33,ERBB4;BID;HSPD1
+Neu-mat,anterograde trans-synaptic signaling (GO:0098916),1.992157584939752e-05,11/244,GRIA1;GABRA1;GRM5;DLG2;SYT1;KCND2;NRXN1;NPTX2;GABRG2;GRM1;NRGN
+Neu-mat,chemical synaptic transmission (GO:0007268),1.992157584939752e-05,12/306,GRIA1;GABRA1;GRM5;DLG2;SYT1;KCND2;NRXN1;NPTX2;GABRG2;GRM1;CBLN2;NRGN
+Neu-mat,modulation of chemical synaptic transmission (GO:0050804),0.00039288871258137226,7/109,GRM5;SYT1;TMEM108;NPTX2;LRRC4C;DGKI;GRM1
+Neu-mat,positive regulation of tau-protein kinase activity (GO:1902949),0.0005698329847885888,3/6,EGR1;HSP90AA1;HSP90AB1
+Neu-mat,"regulation of synaptic transmission, glutamatergic (GO:0051966)",0.0006253353256309095,5/46,GRM5;SYT1;NRXN1;GRM1;DGKI
